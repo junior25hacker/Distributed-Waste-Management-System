@@ -4,7 +4,7 @@
 |---|---|
 | **Feature** | 12, JWT login and refresh (Objective 3, Group 2 – Authentication) |
 | **Role** | TEST (`12/TEST`) |
-| **Author** | `<YOUR FULL NAME>` · Matricule `<YOUR MATRICULE>` · GitHub `junior25hacker` |
+| **Author** | `Tantoh Perez Wirna Junior` · Matricule `ICTU20241310` · GitHub `junior25hacker` |
 | **Service under test** | `gateway` (`services/gateway`, port `8080`) |
 | **Suite** | `tests/e2e/auth-jwt/` (Vitest + `jose`, 32 tests, black box over HTTP) |
 | **Pull request** | [#176 – test/obj3/tantohperez/jwt-e2e](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/176) → `test/obj3/jwt-e2e` |
